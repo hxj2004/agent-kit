@@ -30,6 +30,26 @@ New-Item -ItemType Junction -Path "$env:USERPROFILE\.claude\skills\agent-kit" -T
 
 ## 使用示例
 
+### 方式一：主动敲命令
+
+```
+/agent-kit 搭一个客服 Agent，需要查询订单和转人工功能
+/agent-kit 写一个查询订单的 Tool
+/agent-kit 优化这个 System Prompt
+/agent-kit 分析这段 Agent 日志
+```
+
+### 方式二：聊天时自动触发
+
+当你提到以下内容时，Claude 会主动建议使用本 Skill：
+- "帮我搭一个 Agent"
+- "写一个 Tool"
+- "Agent 出问题了" / "不按预期跑"
+- "RAG 效果不好"
+- "帮我调一下 Prompt"
+
+> ⚠️ 注意：Skill 安装后不会自动运行。Claude 检测到相关话题时会建议你使用，但需要你确认才会执行完整流程。
+
 ### 搭项目
 
 ```

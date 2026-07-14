@@ -118,7 +118,24 @@ Agent 不走预期时，按这个顺序排查：
 | 排序不对 | 相似度不够准 | 加 Cross-Encoder 重排序 |
 | 答案没引用原文 | Prompt 没要求 | 在 System Prompt 里要求引用原文段落 |
 
----
+## 触发方式
+
+当用户提到以下内容时，主动建议使用本 Skill，并询问是否要运行 `/agent-kit`：
+- "帮我搭一个 Agent" / "搭个项目"
+- "写一个 Tool" / "Agent 工具"
+- "帮我调一下这个 Prompt"
+- "Agent 不按预期跑" / "Agent 出问题了"
+- "RAG 效果不好" / "检索不准确"
+
+## 用法
+
+敲命令主动使用：
+
+```
+/agent-kit 搭一个客服 Agent
+/agent-kit 帮我写一个查询订单的 Tool
+/agent-kit 分析这段日志
+```
 
 ## 参考
 
